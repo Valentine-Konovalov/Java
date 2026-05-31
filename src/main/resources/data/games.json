@@ -1,0 +1,3002 @@
+[
+  {
+    "id": null,
+    "igdbId": 100001,
+    "title": "Elden Ring",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/elden-ring"
+  },
+  {
+    "id": null,
+    "igdbId": 100002,
+    "title": "Dark Souls III",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dark-souls-iii"
+  },
+  {
+    "id": null,
+    "igdbId": 100003,
+    "title": "Dark Souls: Remastered",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/570940/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dark-souls-remastered"
+  },
+  {
+    "id": null,
+    "igdbId": 100004,
+    "title": "Dark Souls II: Scholar of the First Sin",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/335300/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dark-souls-ii-scholar-of-the-first-sin"
+  },
+  {
+    "id": null,
+    "igdbId": 100005,
+    "title": "Sekiro: Shadows Die Twice",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/sekiro-shadows-die-twice"
+  },
+  {
+    "id": null,
+    "igdbId": 100006,
+    "title": "Bloodborne",
+    "genre": "Action RPG",
+    "platform": "PlayStation",
+    "releaseYear": 2015,
+    "coverUrl": "/api/games/100006/cover",
+    "igdbUrl": "https://www.igdb.com/games/bloodborne"
+  },
+  {
+    "id": null,
+    "igdbId": 100007,
+    "title": "Demon’s Souls",
+    "genre": "Action RPG",
+    "platform": "PlayStation",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100007/cover",
+    "igdbUrl": "https://www.igdb.com/games/demons-souls"
+  },
+  {
+    "id": null,
+    "igdbId": 100008,
+    "title": "The Witcher 3: Wild Hunt",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-witcher-3-wild-hunt"
+  },
+  {
+    "id": null,
+    "igdbId": 100009,
+    "title": "Cyberpunk 2077",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/cyberpunk-2077"
+  },
+  {
+    "id": null,
+    "igdbId": 100010,
+    "title": "Baldur's Gate 3",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/baldurs-gate-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100011,
+    "title": "Divinity: Original Sin 2",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/435150/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/divinity-original-sin-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100012,
+    "title": "The Elder Scrolls V: Skyrim Special Edition",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/489830/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-elder-scrolls-v-skyrim-special-edition"
+  },
+  {
+    "id": null,
+    "igdbId": 100013,
+    "title": "Fallout 4",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/377160/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/fallout-4"
+  },
+  {
+    "id": null,
+    "igdbId": 100014,
+    "title": "Fallout: New Vegas",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2010,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/22380/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/fallout-new-vegas"
+  },
+  {
+    "id": null,
+    "igdbId": 100015,
+    "title": "Starfield",
+    "genre": "RPG",
+    "platform": "PC / Xbox",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1716740/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/starfield"
+  },
+  {
+    "id": null,
+    "igdbId": 100016,
+    "title": "Grand Theft Auto V",
+    "genre": "Action",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/grand-theft-auto-v"
+  },
+  {
+    "id": null,
+    "igdbId": 100017,
+    "title": "Red Dead Redemption 2",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/red-dead-redemption-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100018,
+    "title": "Terraria",
+    "genre": "Sandbox",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2011,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/terraria"
+  },
+  {
+    "id": null,
+    "igdbId": 100019,
+    "title": "Minecraft",
+    "genre": "Sandbox",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2011,
+    "coverUrl": "/api/games/100019/cover",
+    "igdbUrl": "https://www.igdb.com/games/minecraft"
+  },
+  {
+    "id": null,
+    "igdbId": 100020,
+    "title": "Stardew Valley",
+    "genre": "Simulation",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/stardew-valley"
+  },
+  {
+    "id": null,
+    "igdbId": 100021,
+    "title": "Hades",
+    "genre": "Roguelike",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/hades"
+  },
+  {
+    "id": null,
+    "igdbId": 100022,
+    "title": "Hades II",
+    "genre": "Roguelike",
+    "platform": "PC",
+    "releaseYear": 2024,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145350/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/hades-ii"
+  },
+  {
+    "id": null,
+    "igdbId": 100023,
+    "title": "Celeste",
+    "genre": "Platformer",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/504230/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/celeste"
+  },
+  {
+    "id": null,
+    "igdbId": 100024,
+    "title": "Hollow Knight",
+    "genre": "Metroidvania",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/hollow-knight"
+  },
+  {
+    "id": null,
+    "igdbId": 100025,
+    "title": "Cuphead",
+    "genre": "Run and gun",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/268910/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/cuphead"
+  },
+  {
+    "id": null,
+    "igdbId": 100026,
+    "title": "Dead Cells",
+    "genre": "Roguelike",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dead-cells"
+  },
+  {
+    "id": null,
+    "igdbId": 100027,
+    "title": "Slay the Spire",
+    "genre": "Card roguelike",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/646570/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/slay-the-spire"
+  },
+  {
+    "id": null,
+    "igdbId": 100028,
+    "title": "Disco Elysium",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/disco-elysium"
+  },
+  {
+    "id": null,
+    "igdbId": 100029,
+    "title": "Undertale",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/undertale"
+  },
+  {
+    "id": null,
+    "igdbId": 100030,
+    "title": "Deltarune",
+    "genre": "RPG",
+    "platform": "PC / Console",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1671210/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/deltarune"
+  },
+  {
+    "id": null,
+    "igdbId": 100031,
+    "title": "Outer Wilds",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/753640/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/outer-wilds"
+  },
+  {
+    "id": null,
+    "igdbId": 100032,
+    "title": "Subnautica",
+    "genre": "Survival",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/264710/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/subnautica"
+  },
+  {
+    "id": null,
+    "igdbId": 100033,
+    "title": "Subnautica: Below Zero",
+    "genre": "Survival",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/848450/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/subnautica-below-zero"
+  },
+  {
+    "id": null,
+    "igdbId": 100034,
+    "title": "No Man's Sky",
+    "genre": "Exploration",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/no-mans-sky"
+  },
+  {
+    "id": null,
+    "igdbId": 100035,
+    "title": "Factorio",
+    "genre": "Automation",
+    "platform": "PC",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/factorio"
+  },
+  {
+    "id": null,
+    "igdbId": 100036,
+    "title": "RimWorld",
+    "genre": "Colony sim",
+    "platform": "PC",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/294100/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/rimworld"
+  },
+  {
+    "id": null,
+    "igdbId": 100037,
+    "title": "Oxygen Not Included",
+    "genre": "Colony sim",
+    "platform": "PC",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/oxygen-not-included"
+  },
+  {
+    "id": null,
+    "igdbId": 100038,
+    "title": "Don't Starve Together",
+    "genre": "Survival",
+    "platform": "PC / Console",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dont-starve-together"
+  },
+  {
+    "id": null,
+    "igdbId": 100039,
+    "title": "Don't Starve",
+    "genre": "Survival",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/219740/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dont-starve"
+  },
+  {
+    "id": null,
+    "igdbId": 100040,
+    "title": "Valheim",
+    "genre": "Survival",
+    "platform": "PC / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/892970/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/valheim"
+  },
+  {
+    "id": null,
+    "igdbId": 100041,
+    "title": "Rust",
+    "genre": "Survival",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/252490/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/rust"
+  },
+  {
+    "id": null,
+    "igdbId": 100042,
+    "title": "ARK: Survival Evolved",
+    "genre": "Survival",
+    "platform": "PC / Console",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/346110/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/ark-survival-evolved"
+  },
+  {
+    "id": null,
+    "igdbId": 100043,
+    "title": "Palworld",
+    "genre": "Survival",
+    "platform": "PC / Xbox",
+    "releaseYear": 2024,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/palworld"
+  },
+  {
+    "id": null,
+    "igdbId": 100044,
+    "title": "Lethal Company",
+    "genre": "Co-op horror",
+    "platform": "PC",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/lethal-company"
+  },
+  {
+    "id": null,
+    "igdbId": 100045,
+    "title": "Phasmophobia",
+    "genre": "Co-op horror",
+    "platform": "PC",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/739630/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/phasmophobia"
+  },
+  {
+    "id": null,
+    "igdbId": 100046,
+    "title": "Among Us",
+    "genre": "Party",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/945360/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/among-us"
+  },
+  {
+    "id": null,
+    "igdbId": 100047,
+    "title": "Vampire Survivors",
+    "genre": "Roguelite",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1794680/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/vampire-survivors"
+  },
+  {
+    "id": null,
+    "igdbId": 100048,
+    "title": "Brotato",
+    "genre": "Roguelite",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1942280/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/brotato"
+  },
+  {
+    "id": null,
+    "igdbId": 100049,
+    "title": "The Binding of Isaac: Rebirth",
+    "genre": "Roguelike",
+    "platform": "PC / Console",
+    "releaseYear": 2014,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/250900/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-binding-of-isaac-rebirth"
+  },
+  {
+    "id": null,
+    "igdbId": 100050,
+    "title": "Enter the Gungeon",
+    "genre": "Roguelike",
+    "platform": "PC / Console",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/311690/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/enter-the-gungeon"
+  },
+  {
+    "id": null,
+    "igdbId": 100051,
+    "title": "Risk of Rain 2",
+    "genre": "Roguelike",
+    "platform": "PC / Console",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/632360/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/risk-of-rain-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100052,
+    "title": "Dead by Daylight",
+    "genre": "Horror",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/381210/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dead-by-daylight"
+  },
+  {
+    "id": null,
+    "igdbId": 100053,
+    "title": "Dying Light",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dying-light"
+  },
+  {
+    "id": null,
+    "igdbId": 100054,
+    "title": "Dying Light 2 Stay Human",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/534380/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dying-light-2-stay-human"
+  },
+  {
+    "id": null,
+    "igdbId": 100055,
+    "title": "Metro Exodus",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/metro-exodus"
+  },
+  {
+    "id": null,
+    "igdbId": 100056,
+    "title": "Control Ultimate Edition",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/870780/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/control-ultimate-edition"
+  },
+  {
+    "id": null,
+    "igdbId": 100057,
+    "title": "Alan Wake",
+    "genre": "Thriller",
+    "platform": "PC / Xbox",
+    "releaseYear": 2010,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/108710/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/alan-wake"
+  },
+  {
+    "id": null,
+    "igdbId": 100058,
+    "title": "Alan Wake 2",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1087100/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/alan-wake-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100059,
+    "title": "Quantum Break",
+    "genre": "Action",
+    "platform": "PC / Xbox",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/474960/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/quantum-break"
+  },
+  {
+    "id": null,
+    "igdbId": 100060,
+    "title": "Max Payne 3",
+    "genre": "Shooter",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2012,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/204100/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/max-payne-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100061,
+    "title": "Resident Evil 2",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/883710/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/resident-evil-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100062,
+    "title": "Resident Evil 3",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/952060/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/resident-evil-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100063,
+    "title": "Resident Evil 4",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/resident-evil-4"
+  },
+  {
+    "id": null,
+    "igdbId": 100064,
+    "title": "Resident Evil 7 Biohazard",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/resident-evil-7-biohazard"
+  },
+  {
+    "id": null,
+    "igdbId": 100065,
+    "title": "Resident Evil Village",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/resident-evil-village"
+  },
+  {
+    "id": null,
+    "igdbId": 100066,
+    "title": "Silent Hill 2",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2024,
+    "coverUrl": "/api/games/100066/cover",
+    "igdbUrl": "https://www.igdb.com/games/silent-hill-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100067,
+    "title": "Alien: Isolation",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2014,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/214490/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/alien-isolation"
+  },
+  {
+    "id": null,
+    "igdbId": 100068,
+    "title": "Amnesia: The Dark Descent",
+    "genre": "Horror",
+    "platform": "PC / Console",
+    "releaseYear": 2010,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/57300/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/amnesia-the-dark-descent"
+  },
+  {
+    "id": null,
+    "igdbId": 100069,
+    "title": "Outlast",
+    "genre": "Horror",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/238320/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/outlast"
+  },
+  {
+    "id": null,
+    "igdbId": 100070,
+    "title": "The Evil Within",
+    "genre": "Survival horror",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2014,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/268050/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-evil-within"
+  },
+  {
+    "id": null,
+    "igdbId": 100071,
+    "title": "DOOM Eternal",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/782330/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/doom-eternal"
+  },
+  {
+    "id": null,
+    "igdbId": 100072,
+    "title": "DOOM",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/379720/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/doom"
+  },
+  {
+    "id": null,
+    "igdbId": 100073,
+    "title": "Quake",
+    "genre": "FPS",
+    "platform": "PC / Console",
+    "releaseYear": 1996,
+    "coverUrl": "/api/games/100073/cover",
+    "igdbUrl": "https://www.igdb.com/games/quake"
+  },
+  {
+    "id": null,
+    "igdbId": 100074,
+    "title": "Half-Life",
+    "genre": "FPS",
+    "platform": "PC",
+    "releaseYear": 1998,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/70/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/half-life"
+  },
+  {
+    "id": null,
+    "igdbId": 100075,
+    "title": "Half-Life 2",
+    "genre": "FPS",
+    "platform": "PC / Console",
+    "releaseYear": 2004,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/220/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/half-life-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100076,
+    "title": "Portal",
+    "genre": "Puzzle",
+    "platform": "PC / Console",
+    "releaseYear": 2007,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/400/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/portal"
+  },
+  {
+    "id": null,
+    "igdbId": 100077,
+    "title": "Portal 2",
+    "genre": "Puzzle",
+    "platform": "PC / Console",
+    "releaseYear": 2011,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/portal-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100078,
+    "title": "Left 4 Dead 2",
+    "genre": "Co-op FPS",
+    "platform": "PC / Xbox",
+    "releaseYear": 2009,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/left-4-dead-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100079,
+    "title": "Team Fortress 2",
+    "genre": "FPS",
+    "platform": "PC",
+    "releaseYear": 2007,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/440/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/team-fortress-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100080,
+    "title": "Dota 2",
+    "genre": "MOBA",
+    "platform": "PC",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dota-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100081,
+    "title": "Counter-Strike 2",
+    "genre": "FPS",
+    "platform": "PC",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/counter-strike-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100082,
+    "title": "Apex Legends",
+    "genre": "Battle royale",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/apex-legends"
+  },
+  {
+    "id": null,
+    "igdbId": 100083,
+    "title": "Fortnite",
+    "genre": "Battle royale",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100083/cover",
+    "igdbUrl": "https://www.igdb.com/games/fortnite"
+  },
+  {
+    "id": null,
+    "igdbId": 100084,
+    "title": "PUBG: Battlegrounds",
+    "genre": "Battle royale",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/pubg-battlegrounds"
+  },
+  {
+    "id": null,
+    "igdbId": 100085,
+    "title": "Warframe",
+    "genre": "Action",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/230410/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/warframe"
+  },
+  {
+    "id": null,
+    "igdbId": 100086,
+    "title": "Destiny 2",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1085660/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/destiny-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100087,
+    "title": "Overwatch 2",
+    "genre": "Hero shooter",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100087/cover",
+    "igdbUrl": "https://www.igdb.com/games/overwatch-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100088,
+    "title": "Rainbow Six Siege",
+    "genre": "Tactical FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/359550/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/rainbow-six-siege"
+  },
+  {
+    "id": null,
+    "igdbId": 100089,
+    "title": "Valorant",
+    "genre": "Tactical FPS",
+    "platform": "PC",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100089/cover",
+    "igdbUrl": "https://www.igdb.com/games/valorant"
+  },
+  {
+    "id": null,
+    "igdbId": 100090,
+    "title": "League of Legends",
+    "genre": "MOBA",
+    "platform": "PC",
+    "releaseYear": 2009,
+    "coverUrl": "/api/games/100090/cover",
+    "igdbUrl": "https://www.igdb.com/games/league-of-legends"
+  },
+  {
+    "id": null,
+    "igdbId": 100091,
+    "title": "Genshin Impact",
+    "genre": "Action RPG",
+    "platform": "PC / Mobile / PlayStation",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100091/cover",
+    "igdbUrl": "https://www.igdb.com/games/genshin-impact"
+  },
+  {
+    "id": null,
+    "igdbId": 100092,
+    "title": "Honkai: Star Rail",
+    "genre": "RPG",
+    "platform": "PC / Mobile / PlayStation",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100092/cover",
+    "igdbUrl": "https://www.igdb.com/games/honkai-star-rail"
+  },
+  {
+    "id": null,
+    "igdbId": 100093,
+    "title": "Zenless Zone Zero",
+    "genre": "Action RPG",
+    "platform": "PC / Mobile / PlayStation",
+    "releaseYear": 2024,
+    "coverUrl": "/api/games/100093/cover",
+    "igdbUrl": "https://www.igdb.com/games/zenless-zone-zero"
+  },
+  {
+    "id": null,
+    "igdbId": 100094,
+    "title": "Wuthering Waves",
+    "genre": "Action RPG",
+    "platform": "PC / Mobile",
+    "releaseYear": 2024,
+    "coverUrl": "/api/games/100094/cover",
+    "igdbUrl": "https://www.igdb.com/games/wuthering-waves"
+  },
+  {
+    "id": null,
+    "igdbId": 100095,
+    "title": "THE FINALS",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2073850/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-finals"
+  },
+  {
+    "id": null,
+    "igdbId": 100096,
+    "title": "HELLDIVERS 2",
+    "genre": "Co-op shooter",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2024,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/553850/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/helldivers-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100097,
+    "title": "Deep Rock Galactic",
+    "genre": "Co-op shooter",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/548430/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/deep-rock-galactic"
+  },
+  {
+    "id": null,
+    "igdbId": 100098,
+    "title": "Monster Hunter: World",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/monster-hunter-world"
+  },
+  {
+    "id": null,
+    "igdbId": 100099,
+    "title": "Monster Hunter Rise",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1446780/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/monster-hunter-rise"
+  },
+  {
+    "id": null,
+    "igdbId": 100100,
+    "title": "Monster Hunter Wilds",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2025,
+    "coverUrl": "/api/games/100100/cover",
+    "igdbUrl": "https://www.igdb.com/games/monster-hunter-wilds"
+  },
+  {
+    "id": null,
+    "igdbId": 100101,
+    "title": "Dragon’s Dogma 2",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2024,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2054970/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dragons-dogma-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100102,
+    "title": "Devil May Cry 5",
+    "genre": "Action",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/601150/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/devil-may-cry-5"
+  },
+  {
+    "id": null,
+    "igdbId": 100103,
+    "title": "Metal Gear Solid V: The Phantom Pain",
+    "genre": "Stealth",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/287700/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/metal-gear-solid-v-the-phantom-pain"
+  },
+  {
+    "id": null,
+    "igdbId": 100104,
+    "title": "Death Stranding",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1190460/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/death-stranding"
+  },
+  {
+    "id": null,
+    "igdbId": 100105,
+    "title": "NieR:Automata",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/nierautomata"
+  },
+  {
+    "id": null,
+    "igdbId": 100106,
+    "title": "Persona 5 Royal",
+    "genre": "JRPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1687950/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/persona-5-royal"
+  },
+  {
+    "id": null,
+    "igdbId": 100107,
+    "title": "Persona 4 Golden",
+    "genre": "JRPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2012,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1113000/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/persona-4-golden"
+  },
+  {
+    "id": null,
+    "igdbId": 100108,
+    "title": "Persona 3 Reload",
+    "genre": "JRPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2024,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2161700/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/persona-3-reload"
+  },
+  {
+    "id": null,
+    "igdbId": 100109,
+    "title": "Yakuza 0",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/638970/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/yakuza-0"
+  },
+  {
+    "id": null,
+    "igdbId": 100110,
+    "title": "Yakuza: Like a Dragon",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1235140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/yakuza-like-a-dragon"
+  },
+  {
+    "id": null,
+    "igdbId": 100111,
+    "title": "Judgment",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100111/cover",
+    "igdbUrl": "https://www.igdb.com/games/judgment"
+  },
+  {
+    "id": null,
+    "igdbId": 100112,
+    "title": "Lost Judgment",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100112/cover",
+    "igdbUrl": "https://www.igdb.com/games/lost-judgment"
+  },
+  {
+    "id": null,
+    "igdbId": 100113,
+    "title": "Sleeping Dogs",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2012,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/307690/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/sleeping-dogs"
+  },
+  {
+    "id": null,
+    "igdbId": 100114,
+    "title": "Mafia: Definitive Edition",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1030840/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/mafia-definitive-edition"
+  },
+  {
+    "id": null,
+    "igdbId": 100115,
+    "title": "Watch Dogs",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2014,
+    "coverUrl": "/api/games/100115/cover",
+    "igdbUrl": "https://www.igdb.com/games/watch-dogs"
+  },
+  {
+    "id": null,
+    "igdbId": 100116,
+    "title": "Watch Dogs 2",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/447040/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/watch-dogs-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100117,
+    "title": "Assassin’s Creed II",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2009,
+    "coverUrl": "/api/games/100117/cover",
+    "igdbUrl": "https://www.igdb.com/games/assassins-creed-ii"
+  },
+  {
+    "id": null,
+    "igdbId": 100118,
+    "title": "Assassin’s Creed IV: Black Flag",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2013,
+    "coverUrl": "/api/games/100118/cover",
+    "igdbUrl": "https://www.igdb.com/games/assassins-creed-iv-black-flag"
+  },
+  {
+    "id": null,
+    "igdbId": 100119,
+    "title": "Assassin's Creed Origins",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/582160/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/assassins-creed-origins"
+  },
+  {
+    "id": null,
+    "igdbId": 100120,
+    "title": "Assassin's Creed Odyssey",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/assassins-creed-odyssey"
+  },
+  {
+    "id": null,
+    "igdbId": 100121,
+    "title": "Assassin's Creed Valhalla",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/assassins-creed-valhalla"
+  },
+  {
+    "id": null,
+    "igdbId": 100122,
+    "title": "Civilization VI",
+    "genre": "Strategy",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/civilization-vi"
+  },
+  {
+    "id": null,
+    "igdbId": 100123,
+    "title": "Civilization V",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2010,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/8930/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/civilization-v"
+  },
+  {
+    "id": null,
+    "igdbId": 100124,
+    "title": "Stellaris",
+    "genre": "Strategy",
+    "platform": "PC / Console",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/281990/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/stellaris"
+  },
+  {
+    "id": null,
+    "igdbId": 100125,
+    "title": "Crusader Kings III",
+    "genre": "Strategy",
+    "platform": "PC / Console",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1158310/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/crusader-kings-iii"
+  },
+  {
+    "id": null,
+    "igdbId": 100126,
+    "title": "Europa Universalis IV",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/236850/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/europa-universalis-iv"
+  },
+  {
+    "id": null,
+    "igdbId": 100127,
+    "title": "Hearts of Iron IV",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/394360/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/hearts-of-iron-iv"
+  },
+  {
+    "id": null,
+    "igdbId": 100128,
+    "title": "Total War: WARHAMMER III",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1142710/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/total-war-warhammer-iii"
+  },
+  {
+    "id": null,
+    "igdbId": 100129,
+    "title": "Total War: THREE KINGDOMS",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2019,
+    "coverUrl": "/api/games/100129/cover",
+    "igdbUrl": "https://www.igdb.com/games/total-war-three-kingdoms"
+  },
+  {
+    "id": null,
+    "igdbId": 100130,
+    "title": "Age of Empires II: Definitive Edition",
+    "genre": "Strategy",
+    "platform": "PC / Xbox",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/813780/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/age-of-empires-ii-definitive-edition"
+  },
+  {
+    "id": null,
+    "igdbId": 100131,
+    "title": "Age of Empires IV",
+    "genre": "Strategy",
+    "platform": "PC / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1466860/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/age-of-empires-iv"
+  },
+  {
+    "id": null,
+    "igdbId": 100132,
+    "title": "StarCraft II",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2010,
+    "coverUrl": "/api/games/100132/cover",
+    "igdbUrl": "https://www.igdb.com/games/starcraft-ii"
+  },
+  {
+    "id": null,
+    "igdbId": 100133,
+    "title": "Warcraft III: Reforged",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100133/cover",
+    "igdbUrl": "https://www.igdb.com/games/warcraft-iii-reforged"
+  },
+  {
+    "id": null,
+    "igdbId": 100134,
+    "title": "They Are Billions",
+    "genre": "Strategy",
+    "platform": "PC / Console",
+    "releaseYear": 2019,
+    "coverUrl": "/api/games/100134/cover",
+    "igdbUrl": "https://www.igdb.com/games/they-are-billions"
+  },
+  {
+    "id": null,
+    "igdbId": 100135,
+    "title": "Frostpunk",
+    "genre": "Strategy",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/323190/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/frostpunk"
+  },
+  {
+    "id": null,
+    "igdbId": 100136,
+    "title": "Frostpunk 2",
+    "genre": "Strategy",
+    "platform": "PC",
+    "releaseYear": 2024,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1601580/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/frostpunk-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100137,
+    "title": "Cities: Skylines",
+    "genre": "City builder",
+    "platform": "PC / Console",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/255710/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/cities-skylines"
+  },
+  {
+    "id": null,
+    "igdbId": 100138,
+    "title": "Cities: Skylines II",
+    "genre": "City builder",
+    "platform": "PC / Console",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/949230/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/cities-skylines-ii"
+  },
+  {
+    "id": null,
+    "igdbId": 100139,
+    "title": "Planet Zoo",
+    "genre": "Simulation",
+    "platform": "PC",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/703080/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/planet-zoo"
+  },
+  {
+    "id": null,
+    "igdbId": 100140,
+    "title": "Two Point Hospital",
+    "genre": "Simulation",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/535930/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/two-point-hospital"
+  },
+  {
+    "id": null,
+    "igdbId": 100141,
+    "title": "Two Point Campus",
+    "genre": "Simulation",
+    "platform": "PC / Console",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100141/cover",
+    "igdbUrl": "https://www.igdb.com/games/two-point-campus"
+  },
+  {
+    "id": null,
+    "igdbId": 100142,
+    "title": "The Sims 4",
+    "genre": "Simulation",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2014,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-sims-4"
+  },
+  {
+    "id": null,
+    "igdbId": 100143,
+    "title": "Football Manager 2024",
+    "genre": "Simulation",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100143/cover",
+    "igdbUrl": "https://www.igdb.com/games/football-manager-2024"
+  },
+  {
+    "id": null,
+    "igdbId": 100144,
+    "title": "Forza Horizon 4",
+    "genre": "Racing",
+    "platform": "PC / Xbox",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1293830/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/forza-horizon-4"
+  },
+  {
+    "id": null,
+    "igdbId": 100145,
+    "title": "Forza Horizon 5",
+    "genre": "Racing",
+    "platform": "PC / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/forza-horizon-5"
+  },
+  {
+    "id": null,
+    "igdbId": 100146,
+    "title": "Gran Turismo 7",
+    "genre": "Racing",
+    "platform": "PlayStation",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100146/cover",
+    "igdbUrl": "https://www.igdb.com/games/gran-turismo-7"
+  },
+  {
+    "id": null,
+    "igdbId": 100147,
+    "title": "Need for Speed Heat",
+    "genre": "Racing",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2019,
+    "coverUrl": "/api/games/100147/cover",
+    "igdbUrl": "https://www.igdb.com/games/need-for-speed-heat"
+  },
+  {
+    "id": null,
+    "igdbId": 100148,
+    "title": "Need for Speed Unbound",
+    "genre": "Racing",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100148/cover",
+    "igdbUrl": "https://www.igdb.com/games/need-for-speed-unbound"
+  },
+  {
+    "id": null,
+    "igdbId": 100149,
+    "title": "F1 24",
+    "genre": "Racing",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2024,
+    "coverUrl": "/api/games/100149/cover",
+    "igdbUrl": "https://www.igdb.com/games/f1-24"
+  },
+  {
+    "id": null,
+    "igdbId": 100150,
+    "title": "EA Sports FC 24",
+    "genre": "Sports",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100150/cover",
+    "igdbUrl": "https://www.igdb.com/games/ea-sports-fc-24"
+  },
+  {
+    "id": null,
+    "igdbId": 100151,
+    "title": "NBA 2K24",
+    "genre": "Sports",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100151/cover",
+    "igdbUrl": "https://www.igdb.com/games/nba-2k24"
+  },
+  {
+    "id": null,
+    "igdbId": 100152,
+    "title": "Rocket League",
+    "genre": "Sports",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/252950/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/rocket-league"
+  },
+  {
+    "id": null,
+    "igdbId": 100153,
+    "title": "Euro Truck Simulator 2",
+    "genre": "Simulation",
+    "platform": "PC",
+    "releaseYear": 2012,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/euro-truck-simulator-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100154,
+    "title": "American Truck Simulator",
+    "genre": "Simulation",
+    "platform": "PC",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/270880/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/american-truck-simulator"
+  },
+  {
+    "id": null,
+    "igdbId": 100155,
+    "title": "Microsoft Flight Simulator",
+    "genre": "Simulation",
+    "platform": "PC / Xbox",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100155/cover",
+    "igdbUrl": "https://www.igdb.com/games/microsoft-flight-simulator"
+  },
+  {
+    "id": null,
+    "igdbId": 100156,
+    "title": "BioShock Remastered",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/409710/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/bioshock-remastered"
+  },
+  {
+    "id": null,
+    "igdbId": 100157,
+    "title": "Bioshock Infinite",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/8870/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/bioshock-infinite"
+  },
+  {
+    "id": null,
+    "igdbId": 100158,
+    "title": "Borderlands 2",
+    "genre": "Looter shooter",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2012,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/49520/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/borderlands-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100159,
+    "title": "Borderlands 3",
+    "genre": "Looter shooter",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/397540/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/borderlands-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100160,
+    "title": "Titanfall 2",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/titanfall-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100161,
+    "title": "Prey",
+    "genre": "Immersive sim",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/480490/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/prey"
+  },
+  {
+    "id": null,
+    "igdbId": 100162,
+    "title": "Dishonored",
+    "genre": "Immersive sim",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2012,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/205100/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dishonored"
+  },
+  {
+    "id": null,
+    "igdbId": 100163,
+    "title": "Dishonored 2",
+    "genre": "Immersive sim",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/403640/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dishonored-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100164,
+    "title": "Deathloop",
+    "genre": "Immersive sim",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1252330/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/deathloop"
+  },
+  {
+    "id": null,
+    "igdbId": 100165,
+    "title": "Tomb Raider",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/203160/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/tomb-raider"
+  },
+  {
+    "id": null,
+    "igdbId": 100166,
+    "title": "Rise of the Tomb Raider",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/391220/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/rise-of-the-tomb-raider"
+  },
+  {
+    "id": null,
+    "igdbId": 100167,
+    "title": "Shadow of the Tomb Raider",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/750920/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/shadow-of-the-tomb-raider"
+  },
+  {
+    "id": null,
+    "igdbId": 100168,
+    "title": "Uncharted 4: A Thief’s End",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2016,
+    "coverUrl": "/api/games/100168/cover",
+    "igdbUrl": "https://www.igdb.com/games/uncharted-4-a-thiefs-end"
+  },
+  {
+    "id": null,
+    "igdbId": 100169,
+    "title": "The Last of Us Part I",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100169/cover",
+    "igdbUrl": "https://www.igdb.com/games/the-last-of-us-part-i"
+  },
+  {
+    "id": null,
+    "igdbId": 100170,
+    "title": "God of War",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100170/cover",
+    "igdbUrl": "https://www.igdb.com/games/god-of-war"
+  },
+  {
+    "id": null,
+    "igdbId": 100171,
+    "title": "God of War Ragnarök",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100171/cover",
+    "igdbUrl": "https://www.igdb.com/games/god-of-war-ragnar-k"
+  },
+  {
+    "id": null,
+    "igdbId": 100172,
+    "title": "Marvel’s Spider-Man Remastered",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100172/cover",
+    "igdbUrl": "https://www.igdb.com/games/marvels-spider-man-remastered"
+  },
+  {
+    "id": null,
+    "igdbId": 100173,
+    "title": "Marvel’s Spider-Man: Miles Morales",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100173/cover",
+    "igdbUrl": "https://www.igdb.com/games/marvels-spider-man-miles-morales"
+  },
+  {
+    "id": null,
+    "igdbId": 100174,
+    "title": "Ghost of Tsushima",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100174/cover",
+    "igdbUrl": "https://www.igdb.com/games/ghost-of-tsushima"
+  },
+  {
+    "id": null,
+    "igdbId": 100175,
+    "title": "Horizon Zero Dawn",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100175/cover",
+    "igdbUrl": "https://www.igdb.com/games/horizon-zero-dawn"
+  },
+  {
+    "id": null,
+    "igdbId": 100176,
+    "title": "Horizon Forbidden West",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100176/cover",
+    "igdbUrl": "https://www.igdb.com/games/horizon-forbidden-west"
+  },
+  {
+    "id": null,
+    "igdbId": 100177,
+    "title": "Batman: Arkham Asylum",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2009,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/35140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/batman-arkham-asylum"
+  },
+  {
+    "id": null,
+    "igdbId": 100178,
+    "title": "Batman: Arkham City",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2011,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/200260/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/batman-arkham-city"
+  },
+  {
+    "id": null,
+    "igdbId": 100179,
+    "title": "Batman: Arkham Knight",
+    "genre": "Action adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/208650/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/batman-arkham-knight"
+  },
+  {
+    "id": null,
+    "igdbId": 100180,
+    "title": "Mortal Kombat 11",
+    "genre": "Fighting",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/976310/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/mortal-kombat-11"
+  },
+  {
+    "id": null,
+    "igdbId": 100181,
+    "title": "Mortal Kombat 1",
+    "genre": "Fighting",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100181/cover",
+    "igdbUrl": "https://www.igdb.com/games/mortal-kombat-1"
+  },
+  {
+    "id": null,
+    "igdbId": 100182,
+    "title": "TEKKEN 7",
+    "genre": "Fighting",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/389730/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/tekken-7"
+  },
+  {
+    "id": null,
+    "igdbId": 100183,
+    "title": "TEKKEN 8",
+    "genre": "Fighting",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2024,
+    "coverUrl": "/api/games/100183/cover",
+    "igdbUrl": "https://www.igdb.com/games/tekken-8"
+  },
+  {
+    "id": null,
+    "igdbId": 100184,
+    "title": "Street Fighter 6",
+    "genre": "Fighting",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1364780/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/street-fighter-6"
+  },
+  {
+    "id": null,
+    "igdbId": 100185,
+    "title": "Guilty Gear -Strive-",
+    "genre": "Fighting",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1384160/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/guilty-gear-strive"
+  },
+  {
+    "id": null,
+    "igdbId": 100186,
+    "title": "Super Smash Bros. Ultimate",
+    "genre": "Fighting",
+    "platform": "Switch",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100186/cover",
+    "igdbUrl": "https://www.igdb.com/games/super-smash-bros-ultimate"
+  },
+  {
+    "id": null,
+    "igdbId": 100187,
+    "title": "Sea of Thieves",
+    "genre": "Adventure",
+    "platform": "PC / Xbox",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172620/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/sea-of-thieves"
+  },
+  {
+    "id": null,
+    "igdbId": 100188,
+    "title": "PAYDAY 2",
+    "genre": "Co-op shooter",
+    "platform": "PC / Console",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/218620/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/payday-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100189,
+    "title": "PAYDAY 3",
+    "genre": "Co-op shooter",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100189/cover",
+    "igdbUrl": "https://www.igdb.com/games/payday-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100190,
+    "title": "Satisfactory",
+    "genre": "Automation",
+    "platform": "PC",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/526870/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/satisfactory"
+  },
+  {
+    "id": null,
+    "igdbId": 100191,
+    "title": "Dyson Sphere Program",
+    "genre": "Automation",
+    "platform": "PC",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1366540/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dyson-sphere-program"
+  },
+  {
+    "id": null,
+    "igdbId": 100192,
+    "title": "Raft",
+    "genre": "Survival",
+    "platform": "PC",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/648800/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/raft"
+  },
+  {
+    "id": null,
+    "igdbId": 100193,
+    "title": "The Forest",
+    "genre": "Survival",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/242760/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-forest"
+  },
+  {
+    "id": null,
+    "igdbId": 100194,
+    "title": "Sons Of The Forest",
+    "genre": "Survival",
+    "platform": "PC",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1326470/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/sons-of-the-forest"
+  },
+  {
+    "id": null,
+    "igdbId": 100195,
+    "title": "Green Hell",
+    "genre": "Survival",
+    "platform": "PC / Console",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/815370/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/green-hell"
+  },
+  {
+    "id": null,
+    "igdbId": 100196,
+    "title": "Project Zomboid",
+    "genre": "Survival",
+    "platform": "PC",
+    "releaseYear": 2013,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/108600/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/project-zomboid"
+  },
+  {
+    "id": null,
+    "igdbId": 100197,
+    "title": "Kenshi",
+    "genre": "RPG",
+    "platform": "PC",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/233860/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/kenshi"
+  },
+  {
+    "id": null,
+    "igdbId": 100198,
+    "title": "Mount & Blade II: Bannerlord",
+    "genre": "RPG",
+    "platform": "PC / Console",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/261550/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/mount-and-blade-ii-bannerlord"
+  },
+  {
+    "id": null,
+    "igdbId": 100199,
+    "title": "Kingdom Come: Deliverance",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/379430/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/kingdom-come-deliverance"
+  },
+  {
+    "id": null,
+    "igdbId": 100200,
+    "title": "Valiant Hearts: The Great War",
+    "genre": "Adventure",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2014,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/260230/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/valiant-hearts-the-great-war"
+  },
+  {
+    "id": null,
+    "igdbId": 100201,
+    "title": "Ori and the Blind Forest",
+    "genre": "Platformer",
+    "platform": "PC / Xbox / Switch",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/387290/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/ori-and-the-blind-forest"
+  },
+  {
+    "id": null,
+    "igdbId": 100202,
+    "title": "Ori and the Will of the Wisps",
+    "genre": "Platformer",
+    "platform": "PC / Xbox / Switch",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1057090/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/ori-and-the-will-of-the-wisps"
+  },
+  {
+    "id": null,
+    "igdbId": 100203,
+    "title": "A Plague Tale: Innocence",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/752590/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/a-plague-tale-innocence"
+  },
+  {
+    "id": null,
+    "igdbId": 100204,
+    "title": "A Plague Tale: Requiem",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1182900/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/a-plague-tale-requiem"
+  },
+  {
+    "id": null,
+    "igdbId": 100205,
+    "title": "Stray",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/stray"
+  },
+  {
+    "id": null,
+    "igdbId": 100206,
+    "title": "Firewatch",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2016,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/383870/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/firewatch"
+  },
+  {
+    "id": null,
+    "igdbId": 100207,
+    "title": "Life is Strange",
+    "genre": "Adventure",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2015,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/319630/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/life-is-strange"
+  },
+  {
+    "id": null,
+    "igdbId": 100208,
+    "title": "Life is Strange 2",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/532210/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/life-is-strange-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100209,
+    "title": "Life is Strange: True Colors",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100209/cover",
+    "igdbUrl": "https://www.igdb.com/games/life-is-strange-true-colors"
+  },
+  {
+    "id": null,
+    "igdbId": 100210,
+    "title": "OMORI",
+    "genre": "RPG",
+    "platform": "PC / Console",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1150690/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/omori"
+  },
+  {
+    "id": null,
+    "igdbId": 100211,
+    "title": "Pizza Tower",
+    "genre": "Platformer",
+    "platform": "PC / Switch",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2231450/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/pizza-tower"
+  },
+  {
+    "id": null,
+    "igdbId": 100212,
+    "title": "Cult of the Lamb",
+    "genre": "Roguelike",
+    "platform": "PC / Console",
+    "releaseYear": 2022,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1313140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/cult-of-the-lamb"
+  },
+  {
+    "id": null,
+    "igdbId": 100213,
+    "title": "Inscryption",
+    "genre": "Card game",
+    "platform": "PC / Console",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1092790/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/inscryption"
+  },
+  {
+    "id": null,
+    "igdbId": 100214,
+    "title": "Balatro",
+    "genre": "Card roguelike",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2024,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/2379780/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/balatro"
+  },
+  {
+    "id": null,
+    "igdbId": 100215,
+    "title": "Loop Hero",
+    "genre": "Roguelike",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2021,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282730/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/loop-hero"
+  },
+  {
+    "id": null,
+    "igdbId": 100216,
+    "title": "Graveyard Keeper",
+    "genre": "Simulation",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2018,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/599140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/graveyard-keeper"
+  },
+  {
+    "id": null,
+    "igdbId": 100217,
+    "title": "Dave the Diver",
+    "genre": "Adventure",
+    "platform": "PC / Switch",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1868140/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dave-the-diver"
+  },
+  {
+    "id": null,
+    "igdbId": 100218,
+    "title": "DREDGE",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2023,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1562430/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/dredge"
+  },
+  {
+    "id": null,
+    "igdbId": 100219,
+    "title": "The Long Dark",
+    "genre": "Survival",
+    "platform": "PC / Console",
+    "releaseYear": 2017,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/305620/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/the-long-dark"
+  },
+  {
+    "id": null,
+    "igdbId": 100220,
+    "title": "SnowRunner",
+    "genre": "Simulation",
+    "platform": "PC / Console",
+    "releaseYear": 2020,
+    "coverUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/library_600x900.jpg",
+    "igdbUrl": "https://www.igdb.com/games/snowrunner"
+  },
+  {
+    "id": null,
+    "igdbId": 100221,
+    "title": "Hitman: World of Assassination",
+    "genre": "Stealth",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100221/cover",
+    "igdbUrl": "https://www.igdb.com/games/hitman-world-of-assassination"
+  },
+  {
+    "id": null,
+    "igdbId": 100222,
+    "title": "Sniper Elite 5",
+    "genre": "Shooter",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100222/cover",
+    "igdbUrl": "https://www.igdb.com/games/sniper-elite-5"
+  },
+  {
+    "id": null,
+    "igdbId": 100223,
+    "title": "Wolfenstein: The New Order",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2014,
+    "coverUrl": "/api/games/100223/cover",
+    "igdbUrl": "https://www.igdb.com/games/wolfenstein-the-new-order"
+  },
+  {
+    "id": null,
+    "igdbId": 100224,
+    "title": "Wolfenstein II: The New Colossus",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100224/cover",
+    "igdbUrl": "https://www.igdb.com/games/wolfenstein-ii-the-new-colossus"
+  },
+  {
+    "id": null,
+    "igdbId": 100225,
+    "title": "Far Cry 3",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2012,
+    "coverUrl": "/api/games/100225/cover",
+    "igdbUrl": "https://www.igdb.com/games/far-cry-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100226,
+    "title": "Far Cry 4",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2014,
+    "coverUrl": "/api/games/100226/cover",
+    "igdbUrl": "https://www.igdb.com/games/far-cry-4"
+  },
+  {
+    "id": null,
+    "igdbId": 100227,
+    "title": "Far Cry 5",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100227/cover",
+    "igdbUrl": "https://www.igdb.com/games/far-cry-5"
+  },
+  {
+    "id": null,
+    "igdbId": 100228,
+    "title": "Far Cry 6",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100228/cover",
+    "igdbUrl": "https://www.igdb.com/games/far-cry-6"
+  },
+  {
+    "id": null,
+    "igdbId": 100229,
+    "title": "Crysis Remastered",
+    "genre": "FPS",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100229/cover",
+    "igdbUrl": "https://www.igdb.com/games/crysis-remastered"
+  },
+  {
+    "id": null,
+    "igdbId": 100230,
+    "title": "Kingdom Hearts III",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2019,
+    "coverUrl": "/api/games/100230/cover",
+    "igdbUrl": "https://www.igdb.com/games/kingdom-hearts-iii"
+  },
+  {
+    "id": null,
+    "igdbId": 100231,
+    "title": "Final Fantasy VII Remake",
+    "genre": "JRPG",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100231/cover",
+    "igdbUrl": "https://www.igdb.com/games/final-fantasy-vii-remake"
+  },
+  {
+    "id": null,
+    "igdbId": 100232,
+    "title": "Final Fantasy XIV",
+    "genre": "MMORPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2010,
+    "coverUrl": "/api/games/100232/cover",
+    "igdbUrl": "https://www.igdb.com/games/final-fantasy-xiv"
+  },
+  {
+    "id": null,
+    "igdbId": 100233,
+    "title": "Final Fantasy XVI",
+    "genre": "Action RPG",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100233/cover",
+    "igdbUrl": "https://www.igdb.com/games/final-fantasy-xvi"
+  },
+  {
+    "id": null,
+    "igdbId": 100234,
+    "title": "Dragon Quest XI S",
+    "genre": "JRPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100234/cover",
+    "igdbUrl": "https://www.igdb.com/games/dragon-quest-xi-s"
+  },
+  {
+    "id": null,
+    "igdbId": 100235,
+    "title": "Octopath Traveler",
+    "genre": "JRPG",
+    "platform": "PC / Xbox / Switch",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100235/cover",
+    "igdbUrl": "https://www.igdb.com/games/octopath-traveler"
+  },
+  {
+    "id": null,
+    "igdbId": 100236,
+    "title": "Sea of Stars",
+    "genre": "RPG",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100236/cover",
+    "igdbUrl": "https://www.igdb.com/games/sea-of-stars"
+  },
+  {
+    "id": null,
+    "igdbId": 100237,
+    "title": "Chrono Trigger",
+    "genre": "JRPG",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 1995,
+    "coverUrl": "/api/games/100237/cover",
+    "igdbUrl": "https://www.igdb.com/games/chrono-trigger"
+  },
+  {
+    "id": null,
+    "igdbId": 100238,
+    "title": "Tales of Arise",
+    "genre": "JRPG",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100238/cover",
+    "igdbUrl": "https://www.igdb.com/games/tales-of-arise"
+  },
+  {
+    "id": null,
+    "igdbId": 100239,
+    "title": "XCOM 2",
+    "genre": "Strategy",
+    "platform": "PC / Console",
+    "releaseYear": 2016,
+    "coverUrl": "/api/games/100239/cover",
+    "igdbUrl": "https://www.igdb.com/games/xcom-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100240,
+    "title": "Marvel’s Midnight Suns",
+    "genre": "Strategy",
+    "platform": "PC / PlayStation / Xbox / Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100240/cover",
+    "igdbUrl": "https://www.igdb.com/games/marvels-midnight-suns"
+  },
+  {
+    "id": null,
+    "igdbId": 100241,
+    "title": "Into the Breach",
+    "genre": "Strategy",
+    "platform": "PC / Mobile / Switch",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100241/cover",
+    "igdbUrl": "https://www.igdb.com/games/into-the-breach"
+  },
+  {
+    "id": null,
+    "igdbId": 100242,
+    "title": "FTL: Faster Than Light",
+    "genre": "Strategy",
+    "platform": "PC / Mobile",
+    "releaseYear": 2012,
+    "coverUrl": "/api/games/100242/cover",
+    "igdbUrl": "https://www.igdb.com/games/ftl-faster-than-light"
+  },
+  {
+    "id": null,
+    "igdbId": 100243,
+    "title": "Papers, Please",
+    "genre": "Simulation",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2013,
+    "coverUrl": "/api/games/100243/cover",
+    "igdbUrl": "https://www.igdb.com/games/papers-please"
+  },
+  {
+    "id": null,
+    "igdbId": 100244,
+    "title": "Return of the Obra Dinn",
+    "genre": "Puzzle",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100244/cover",
+    "igdbUrl": "https://www.igdb.com/games/return-of-the-obra-dinn"
+  },
+  {
+    "id": null,
+    "igdbId": 100245,
+    "title": "The Stanley Parable: Ultra Deluxe",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100245/cover",
+    "igdbUrl": "https://www.igdb.com/games/the-stanley-parable-ultra-deluxe"
+  },
+  {
+    "id": null,
+    "igdbId": 100246,
+    "title": "What Remains of Edith Finch",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100246/cover",
+    "igdbUrl": "https://www.igdb.com/games/what-remains-of-edith-finch"
+  },
+  {
+    "id": null,
+    "igdbId": 100247,
+    "title": "Journey",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation / iOS",
+    "releaseYear": 2012,
+    "coverUrl": "/api/games/100247/cover",
+    "igdbUrl": "https://www.igdb.com/games/journey"
+  },
+  {
+    "id": null,
+    "igdbId": 100248,
+    "title": "ABZÛ",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2016,
+    "coverUrl": "/api/games/100248/cover",
+    "igdbUrl": "https://www.igdb.com/games/abz"
+  },
+  {
+    "id": null,
+    "igdbId": 100249,
+    "title": "Inside",
+    "genre": "Puzzle platformer",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2016,
+    "coverUrl": "/api/games/100249/cover",
+    "igdbUrl": "https://www.igdb.com/games/inside"
+  },
+  {
+    "id": null,
+    "igdbId": 100250,
+    "title": "Limbo",
+    "genre": "Puzzle platformer",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2010,
+    "coverUrl": "/api/games/100250/cover",
+    "igdbUrl": "https://www.igdb.com/games/limbo"
+  },
+  {
+    "id": null,
+    "igdbId": 100251,
+    "title": "Little Nightmares",
+    "genre": "Horror platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100251/cover",
+    "igdbUrl": "https://www.igdb.com/games/little-nightmares"
+  },
+  {
+    "id": null,
+    "igdbId": 100252,
+    "title": "Little Nightmares II",
+    "genre": "Horror platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100252/cover",
+    "igdbUrl": "https://www.igdb.com/games/little-nightmares-ii"
+  },
+  {
+    "id": null,
+    "igdbId": 100253,
+    "title": "Crash Bandicoot 4: It’s About Time",
+    "genre": "Platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100253/cover",
+    "igdbUrl": "https://www.igdb.com/games/crash-bandicoot-4-its-about-time"
+  },
+  {
+    "id": null,
+    "igdbId": 100254,
+    "title": "Spyro Reignited Trilogy",
+    "genre": "Platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100254/cover",
+    "igdbUrl": "https://www.igdb.com/games/spyro-reignited-trilogy"
+  },
+  {
+    "id": null,
+    "igdbId": 100255,
+    "title": "Sonic Frontiers",
+    "genre": "Platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100255/cover",
+    "igdbUrl": "https://www.igdb.com/games/sonic-frontiers"
+  },
+  {
+    "id": null,
+    "igdbId": 100256,
+    "title": "Sonic Mania",
+    "genre": "Platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100256/cover",
+    "igdbUrl": "https://www.igdb.com/games/sonic-mania"
+  },
+  {
+    "id": null,
+    "igdbId": 100257,
+    "title": "Rayman Legends",
+    "genre": "Platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2013,
+    "coverUrl": "/api/games/100257/cover",
+    "igdbUrl": "https://www.igdb.com/games/rayman-legends"
+  },
+  {
+    "id": null,
+    "igdbId": 100258,
+    "title": "Prince of Persia: The Lost Crown",
+    "genre": "Metroidvania",
+    "platform": "PC / Console",
+    "releaseYear": 2024,
+    "coverUrl": "/api/games/100258/cover",
+    "igdbUrl": "https://www.igdb.com/games/prince-of-persia-the-lost-crown"
+  },
+  {
+    "id": null,
+    "igdbId": 100259,
+    "title": "Metroid Dread",
+    "genre": "Metroidvania",
+    "platform": "Switch",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100259/cover",
+    "igdbUrl": "https://www.igdb.com/games/metroid-dread"
+  },
+  {
+    "id": null,
+    "igdbId": 100260,
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "genre": "Adventure",
+    "platform": "Switch",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100260/cover",
+    "igdbUrl": "https://www.igdb.com/games/the-legend-of-zelda-breath-of-the-wild"
+  },
+  {
+    "id": null,
+    "igdbId": 100261,
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "genre": "Adventure",
+    "platform": "Switch",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100261/cover",
+    "igdbUrl": "https://www.igdb.com/games/the-legend-of-zelda-tears-of-the-kingdom"
+  },
+  {
+    "id": null,
+    "igdbId": 100262,
+    "title": "Super Mario Odyssey",
+    "genre": "Platformer",
+    "platform": "Switch",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100262/cover",
+    "igdbUrl": "https://www.igdb.com/games/super-mario-odyssey"
+  },
+  {
+    "id": null,
+    "igdbId": 100263,
+    "title": "Mario Kart 8 Deluxe",
+    "genre": "Racing",
+    "platform": "Switch",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100263/cover",
+    "igdbUrl": "https://www.igdb.com/games/mario-kart-8-deluxe"
+  },
+  {
+    "id": null,
+    "igdbId": 100264,
+    "title": "Animal Crossing: New Horizons",
+    "genre": "Simulation",
+    "platform": "Switch",
+    "releaseYear": 2020,
+    "coverUrl": "/api/games/100264/cover",
+    "igdbUrl": "https://www.igdb.com/games/animal-crossing-new-horizons"
+  },
+  {
+    "id": null,
+    "igdbId": 100265,
+    "title": "Pokémon Legends: Arceus",
+    "genre": "RPG",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100265/cover",
+    "igdbUrl": "https://www.igdb.com/games/pok-mon-legends-arceus"
+  },
+  {
+    "id": null,
+    "igdbId": 100266,
+    "title": "Pokémon Scarlet",
+    "genre": "RPG",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100266/cover",
+    "igdbUrl": "https://www.igdb.com/games/pok-mon-scarlet"
+  },
+  {
+    "id": null,
+    "igdbId": 100267,
+    "title": "Pokémon Violet",
+    "genre": "RPG",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100267/cover",
+    "igdbUrl": "https://www.igdb.com/games/pok-mon-violet"
+  },
+  {
+    "id": null,
+    "igdbId": 100268,
+    "title": "Xenoblade Chronicles 3",
+    "genre": "JRPG",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100268/cover",
+    "igdbUrl": "https://www.igdb.com/games/xenoblade-chronicles-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100269,
+    "title": "Fire Emblem: Three Houses",
+    "genre": "Strategy RPG",
+    "platform": "Switch",
+    "releaseYear": 2019,
+    "coverUrl": "/api/games/100269/cover",
+    "igdbUrl": "https://www.igdb.com/games/fire-emblem-three-houses"
+  },
+  {
+    "id": null,
+    "igdbId": 100270,
+    "title": "Bayonetta 3",
+    "genre": "Action",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100270/cover",
+    "igdbUrl": "https://www.igdb.com/games/bayonetta-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100271,
+    "title": "Splatoon 3",
+    "genre": "Shooter",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100271/cover",
+    "igdbUrl": "https://www.igdb.com/games/splatoon-3"
+  },
+  {
+    "id": null,
+    "igdbId": 100272,
+    "title": "Splatoon 2",
+    "genre": "Shooter",
+    "platform": "Switch",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100272/cover",
+    "igdbUrl": "https://www.igdb.com/games/splatoon-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100273,
+    "title": "Mario + Rabbids Kingdom Battle",
+    "genre": "Strategy",
+    "platform": "Switch",
+    "releaseYear": 2017,
+    "coverUrl": "/api/games/100273/cover",
+    "igdbUrl": "https://www.igdb.com/games/mario-rabbids-kingdom-battle"
+  },
+  {
+    "id": null,
+    "igdbId": 100274,
+    "title": "Mario + Rabbids Sparks of Hope",
+    "genre": "Strategy",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100274/cover",
+    "igdbUrl": "https://www.igdb.com/games/mario-rabbids-sparks-of-hope"
+  },
+  {
+    "id": null,
+    "igdbId": 100275,
+    "title": "Pikmin 4",
+    "genre": "Strategy",
+    "platform": "Switch",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100275/cover",
+    "igdbUrl": "https://www.igdb.com/games/pikmin-4"
+  },
+  {
+    "id": null,
+    "igdbId": 100276,
+    "title": "Kirby and the Forgotten Land",
+    "genre": "Platformer",
+    "platform": "Switch",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100276/cover",
+    "igdbUrl": "https://www.igdb.com/games/kirby-and-the-forgotten-land"
+  },
+  {
+    "id": null,
+    "igdbId": 100277,
+    "title": "Hi-Fi RUSH",
+    "genre": "Action",
+    "platform": "PC / Xbox / PlayStation",
+    "releaseYear": 2023,
+    "coverUrl": "/api/games/100277/cover",
+    "igdbUrl": "https://www.igdb.com/games/hi-fi-rush"
+  },
+  {
+    "id": null,
+    "igdbId": 100278,
+    "title": "Grounded",
+    "genre": "Survival",
+    "platform": "PC / Xbox",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100278/cover",
+    "igdbUrl": "https://www.igdb.com/games/grounded"
+  },
+  {
+    "id": null,
+    "igdbId": 100279,
+    "title": "Pentiment",
+    "genre": "Adventure",
+    "platform": "PC / Xbox / Switch / PlayStation",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100279/cover",
+    "igdbUrl": "https://www.igdb.com/games/pentiment"
+  },
+  {
+    "id": null,
+    "igdbId": 100280,
+    "title": "Psychonauts 2",
+    "genre": "Platformer",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100280/cover",
+    "igdbUrl": "https://www.igdb.com/games/psychonauts-2"
+  },
+  {
+    "id": null,
+    "igdbId": 100281,
+    "title": "Halo Infinite",
+    "genre": "FPS",
+    "platform": "PC / Xbox",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100281/cover",
+    "igdbUrl": "https://www.igdb.com/games/halo-infinite"
+  },
+  {
+    "id": null,
+    "igdbId": 100282,
+    "title": "Halo: The Master Chief Collection",
+    "genre": "FPS",
+    "platform": "PC / Xbox",
+    "releaseYear": 2014,
+    "coverUrl": "/api/games/100282/cover",
+    "igdbUrl": "https://www.igdb.com/games/halo-the-master-chief-collection"
+  },
+  {
+    "id": null,
+    "igdbId": 100283,
+    "title": "Gears 5",
+    "genre": "Shooter",
+    "platform": "PC / Xbox",
+    "releaseYear": 2019,
+    "coverUrl": "/api/games/100283/cover",
+    "igdbUrl": "https://www.igdb.com/games/gears-5"
+  },
+  {
+    "id": null,
+    "igdbId": 100284,
+    "title": "Ori Collection",
+    "genre": "Platformer",
+    "platform": "PC / Xbox / Switch",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100284/cover",
+    "igdbUrl": "https://www.igdb.com/games/ori-collection"
+  },
+  {
+    "id": null,
+    "igdbId": 100285,
+    "title": "It Takes Two",
+    "genre": "Co-op adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100285/cover",
+    "igdbUrl": "https://www.igdb.com/games/it-takes-two"
+  },
+  {
+    "id": null,
+    "igdbId": 100286,
+    "title": "A Way Out",
+    "genre": "Co-op adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100286/cover",
+    "igdbUrl": "https://www.igdb.com/games/a-way-out"
+  },
+  {
+    "id": null,
+    "igdbId": 100287,
+    "title": "Unravel Two",
+    "genre": "Puzzle platformer",
+    "platform": "PC / Console",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100287/cover",
+    "igdbUrl": "https://www.igdb.com/games/unravel-two"
+  },
+  {
+    "id": null,
+    "igdbId": 100288,
+    "title": "Brothers: A Tale of Two Sons",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2013,
+    "coverUrl": "/api/games/100288/cover",
+    "igdbUrl": "https://www.igdb.com/games/brothers-a-tale-of-two-sons"
+  },
+  {
+    "id": null,
+    "igdbId": 100289,
+    "title": "The Quarry",
+    "genre": "Horror",
+    "platform": "PC / PlayStation / Xbox",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100289/cover",
+    "igdbUrl": "https://www.igdb.com/games/the-quarry"
+  },
+  {
+    "id": null,
+    "igdbId": 100290,
+    "title": "Until Dawn",
+    "genre": "Horror",
+    "platform": "PlayStation / PC",
+    "releaseYear": 2015,
+    "coverUrl": "/api/games/100290/cover",
+    "igdbUrl": "https://www.igdb.com/games/until-dawn"
+  },
+  {
+    "id": null,
+    "igdbId": 100291,
+    "title": "Detroit: Become Human",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2018,
+    "coverUrl": "/api/games/100291/cover",
+    "igdbUrl": "https://www.igdb.com/games/detroit-become-human"
+  },
+  {
+    "id": null,
+    "igdbId": 100292,
+    "title": "Heavy Rain",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2010,
+    "coverUrl": "/api/games/100292/cover",
+    "igdbUrl": "https://www.igdb.com/games/heavy-rain"
+  },
+  {
+    "id": null,
+    "igdbId": 100293,
+    "title": "Beyond: Two Souls",
+    "genre": "Adventure",
+    "platform": "PC / PlayStation",
+    "releaseYear": 2013,
+    "coverUrl": "/api/games/100293/cover",
+    "igdbUrl": "https://www.igdb.com/games/beyond-two-souls"
+  },
+  {
+    "id": null,
+    "igdbId": 100294,
+    "title": "Twelve Minutes",
+    "genre": "Adventure",
+    "platform": "PC / Console",
+    "releaseYear": 2021,
+    "coverUrl": "/api/games/100294/cover",
+    "igdbUrl": "https://www.igdb.com/games/twelve-minutes"
+  },
+  {
+    "id": null,
+    "igdbId": 100295,
+    "title": "Her Story",
+    "genre": "FMV",
+    "platform": "PC / Mobile",
+    "releaseYear": 2015,
+    "coverUrl": "/api/games/100295/cover",
+    "igdbUrl": "https://www.igdb.com/games/her-story"
+  },
+  {
+    "id": null,
+    "igdbId": 100296,
+    "title": "Telling Lies",
+    "genre": "FMV",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2019,
+    "coverUrl": "/api/games/100296/cover",
+    "igdbUrl": "https://www.igdb.com/games/telling-lies"
+  },
+  {
+    "id": null,
+    "igdbId": 100297,
+    "title": "Immortality",
+    "genre": "FMV",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2022,
+    "coverUrl": "/api/games/100297/cover",
+    "igdbUrl": "https://www.igdb.com/games/immortality"
+  },
+  {
+    "id": null,
+    "igdbId": 100298,
+    "title": "The Wolf Among Us",
+    "genre": "Adventure",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2013,
+    "coverUrl": "/api/games/100298/cover",
+    "igdbUrl": "https://www.igdb.com/games/the-wolf-among-us"
+  },
+  {
+    "id": null,
+    "igdbId": 100299,
+    "title": "The Walking Dead: Season One",
+    "genre": "Adventure",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2012,
+    "coverUrl": "/api/games/100299/cover",
+    "igdbUrl": "https://www.igdb.com/games/the-walking-dead-season-one"
+  },
+  {
+    "id": null,
+    "igdbId": 100300,
+    "title": "Batman: The Telltale Series",
+    "genre": "Adventure",
+    "platform": "PC / Mobile / Console",
+    "releaseYear": 2016,
+    "coverUrl": "/api/games/100300/cover",
+    "igdbUrl": "https://www.igdb.com/games/batman-the-telltale-series"
+  }
+]

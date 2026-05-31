@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${tierlist.title} + ' - TierGamer'">TierGamer</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script defer th:src="@{/js/tiergamer.js}"></script>
+</head>
+<body class="tier-page" th:attr="data-tierlist-id=${tierlist.id}">
+<header class="topbar compact">
+    <a th:href="@{/}" class="brand">TierGamer</a>
+    <form th:action="@{/tierlists/{id}/title(id=${tierlist.id})}" method="post" class="title-bar-form">
+        <input class="title-input dark compact-title" type="text" name="title" th:value="${tierlist.title}" required>
+        <button type="submit" class="button small">Зберегти</button>
+    </form>
+    <div class="actions">
+        <a class="button secondary small" th:href="@{/tierlists/{id}/export(id=${tierlist.id})}">Завантажити JSON</a>
+        <form th:action="@{/tierlists/{id}/delete(id=${tierlist.id})}" method="post" onsubmit="return confirm('Видалити цей тирліст?')">
+            <button class="danger small" type="submit">Видалити</button>
+        </form>
+    </div>
+</header>
+
+<main class="tier-layout">
+    <section class="tier-board tiermaker-style">
+        <div class="tier-row" th:each="column, stat : ${tierlist.columns}" th:attr="data-column-id=${column.id}">
+            <div class="tier-name editable-tier-name" th:classappend="' tier-color-' + ${stat.index}"
+                 contenteditable="true" spellcheck="false" th:attr="data-column-id=${column.id}" th:text="${column.name}">10</div>
+
+            <div class="tier-games drop-zone" th:attr="data-column-id=${column.id}">
+                <div class="game-card compact-card draggable-game" th:each="item : ${column.items}"
+                     draggable="true" th:attr="data-item-id=${item.id}">
+                    <a th:href="${item.game.igdbUrl}" target="_blank" rel="noopener" th:title="${item.game.title}" draggable="false">
+                        <img th:src="${item.game.coverUrl}" th:alt="${item.game.title}" draggable="false" th:attr="onerror=|this.onerror=null;this.src='/api/games/${item.game.igdbId}/cover';|">
+                    </a>
+                    <form class="remove-game-form" th:action="@{/tierlists/{id}/items/{itemId}/delete(id=${tierlist.id}, itemId=${item.id})}" method="post">
+                        <button type="submit" title="Видалити гру">×</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="tier-controls column-move-controls" th:classappend="' tier-color-' + ${stat.index}">
+                <form th:action="@{/tierlists/{id}/columns/{columnId}/move(id=${tierlist.id}, columnId=${column.id})}" method="post">
+                    <input type="hidden" name="direction" value="up">
+                    <button type="submit" class="arrow-button" title="Підняти тир вгору">⌃</button>
+                </form>
+                <form th:action="@{/tierlists/{id}/columns/{columnId}/move(id=${tierlist.id}, columnId=${column.id})}" method="post">
+                    <input type="hidden" name="direction" value="down">
+                    <button type="submit" class="arrow-button" title="Опустити тир вниз">⌄</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <aside class="search-panel card">
+        <h2>Знайти гру</h2>
+        <p class="hint">Знайдіть гру, оберіть тир і додайте її до тирліста. Натискання на обкладинку відкриває сторінку IGDB.</p>
+        <form th:action="@{/tierlists/{id}(id=${tierlist.id})}" method="get" class="search vertical">
+            <input type="text" name="query" th:value="${query}" placeholder="elden, minecraft, portal...">
+            <button type="submit">Пошук</button>
+            <a class="button secondary" th:href="@{/tierlists/{id}(id=${tierlist.id})}">Показати всі</a>
+        </form>
+
+        <div class="catalog vertical-list" th:if="${!#lists.isEmpty(searchResults)}">
+            <div class="catalog-item catalog-draggable-game" th:each="game : ${searchResults}" draggable="true" th:attr="data-igdb-id=${game.igdbId}">
+                <a th:href="${game.igdbUrl}" target="_blank" rel="noopener" draggable="false">
+                    <img draggable="false" th:src="${game.coverUrl}" th:alt="${game.title}" th:attr="onerror=|this.onerror=null;this.src='/api/games/${game.igdbId}/cover';|">
+                </a>
+                <div>
+                    <h3 th:text="${game.title}">Гра</h3>
+                    <p th:text="${game.genre} + ' • ' + ${game.platform} + ' • ' + ${game.releaseYear}">Інформація</p>
+                    <form th:action="@{/tierlists/{id}/games(id=${tierlist.id})}" method="post" class="add-form">
+                        <input type="hidden" name="igdbId" th:value="${game.igdbId}">
+                        <input type="hidden" name="query" th:value="${query}">
+                        <input type="hidden" name="page" th:value="${page}">
+                        <select name="columnId" required>
+                            <option th:each="column : ${tierlist.columns}" th:value="${column.id}" th:text="${column.name}">10</option>
+                        </select>
+                        <button type="submit">Додати</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="empty" th:if="${#lists.isEmpty(searchResults)}">Ігри не знайдено.</div>
+
+        <div class="pager" th:if="${totalPages > 1}">
+            <a class="button secondary small" th:classappend="${page <= 0} ? ' disabled' : ''"
+               th:href="@{/tierlists/{id}(id=${tierlist.id}, query=${query}, page=${page - 1})}">Назад</a>
+            <span th:text="${page + 1} + ' з ' + ${totalPages}">1 з 6</span>
+            <a class="button secondary small" th:classappend="${page + 1 >= totalPages} ? ' disabled' : ''"
+               th:href="@{/tierlists/{id}(id=${tierlist.id}, query=${query}, page=${page + 1})}">Далі</a>
+        </div>
+    </aside>
+</main>
+</body>
+</html>

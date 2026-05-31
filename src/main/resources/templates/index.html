@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>TierGamer</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header class="hero">
+    <div>
+        <h1>TierGamer</h1>
+        <p>Створюйте тирлісти відеоігор, додавайте ігри з локального IGDB-каталогу, експортуйте результат у JSON та відновлюйте його через імпорт.</p>
+    </div>
+</header>
+
+<main class="container">
+    <section class="card grid-two home-card">
+        <div>
+            <h2>Створити новий тирліст</h2>
+            <form th:action="@{/tierlists}" method="post" class="form">
+                <label>Назва</label>
+                <input type="text" name="title" placeholder="Мої улюблені ігри" required>
+
+                <label>Кількість тирів</label>
+                <input type="number" name="columnCount" value="10" min="1" max="10" required>
+
+                <button type="submit">Створити</button>
+            </form>
+        </div>
+        <div>
+            <h2>Імпорт JSON-тирліста</h2>
+            <form th:action="@{/tierlists/import}" method="post" enctype="multipart/form-data" class="form">
+                <label>Оберіть JSON-файл TierGamer</label>
+                <input type="file" name="file" accept="application/json,.json" required>
+                <button type="submit">Імпортувати</button>
+            </form>
+            <p class="hint">Файл зберігає назву тирліста, назви тирів, вибрані ігри, порядок ігор та посилання на IGDB.</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Збережені тирлісти</h2>
+        <div th:if="${#lists.isEmpty(tierlists)}" class="empty">Поки що немає тирлістів. Створіть перший.</div>
+        <div class="saved-list" th:each="tierlist : ${tierlists}">
+            <a class="saved-link" th:href="@{/tierlists/{id}(id=${tierlist.id})}">
+                <strong th:text="${tierlist.title}">Тирліст</strong>
+                <span th:text="${#lists.size(tierlist.columns)} + ' тирів'">10 тирів</span>
+            </a>
+            <form th:action="@{/tierlists/{id}/delete(id=${tierlist.id})}" method="post" onsubmit="return confirm('Видалити цей тирліст?')">
+                <button class="danger small" type="submit">Видалити</button>
+            </form>
+        </div>
+    </section>
+</main>
+</body>
+</html>
